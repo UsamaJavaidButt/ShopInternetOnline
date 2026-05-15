@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+<h1>Shop Internet Online</h1>
 
-# Run and deploy your AI Studio app
+<p>A premium ISP comparison and internet provider marketplace.</p>
 
-This contains everything you need to run your app locally.
+<p>A premium internet platform built with Next.js, Tailwind CSS, and Framer Motion.</p>
 
-View your app in AI Studio: https://ai.studio/apps/a8ffb72c-91e8-4bab-8e2a-40f1d714926e
+<h2>Live:</h2>
+<p>www.shopinternetonline.com</p>
 
-## Run Locally
+<h2>Run Locally</h2>
 
-**Prerequisites:**  Node.js
+<p><strong>Prerequisites:</strong> Node.js</p>
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+<ol>
+  <li>Install dependencies: <code>npm install</code></li>
+  <li>Run the app: <code>npm run dev</code></li>
+</ol>
