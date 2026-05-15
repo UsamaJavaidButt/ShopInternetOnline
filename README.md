@@ -2,7 +2,7 @@
 
 <p>A premium ISP comparison and internet provider marketplace.</p>
 
-<p>A premium internet platform built with Next.js, Tailwind CSS, and Framer Motion.</p>
+<p>A internet platform built with Next.js, Tailwind CSS, and Framer Motion.</p>
 
 <h2>Live:</h2>
 <p>www.shopinternetonline.com</p>
